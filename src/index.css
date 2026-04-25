@@ -1,0 +1,52 @@
+/* ==========================================
+   ESTILOS GLOBAIS – Gerar Proposta Travel
+   ========================================== */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --gold:        #B8973A;
+  --gold-light:  #D4AF50;
+  --gold-dark:   #8A6E25;
+  --navy:        #1A2540;
+  --navy-light:  #243154;
+  --white:       #FFFFFF;
+  --gray-50:     #F8F9FA;
+  --gray-100:    #F0F1F3;
+  --gray-200:    #E2E4E8;
+  --gray-400:    #9BA3B0;
+  --gray-600:    #5A6270;
+  --gray-800:    #2C3340;
+  --danger:      #C0392B;
+  --success:     #1E7E34;
+
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body:    'Source Sans 3', 'Segoe UI', sans-serif;
+
+  --shadow-sm:  0 1px 3px rgba(0,0,0,.08);
+  --shadow-md:  0 4px 16px rgba(0,0,0,.10);
+  --shadow-lg:  0 8px 32px rgba(0,0,0,.14);
+
+  --radius:     6px;
+  --radius-lg:  10px;
+}
+
+html { font-size: 15px; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--gray-100);
+  color: var(--gray-800);
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+input, select, textarea, button {
+  font-family: var(--font-body);
+}
+
+button { cursor: pointer; }

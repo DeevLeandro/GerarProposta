@@ -1,0 +1,394 @@
+/* App.css – layout principal da tela dividida */
+
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ── Topbar ── */
+.topbar {
+  background: var(--navy);
+  color: var(--white);
+  padding: 0 32px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: var(--shadow-md);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.topbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.topbar-logo-circle {
+  width: 38px;
+  height: 38px;
+  background: var(--gold);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--navy);
+  flex-shrink: 0;
+}
+
+.topbar-title {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  letter-spacing: .03em;
+  color: var(--gold-light);
+}
+
+.topbar-subtitle {
+  font-size: .72rem;
+  color: var(--gray-400);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+
+.topbar-actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* ── Workspace ── */
+.workspace {
+  display: grid;
+  grid-template-columns: 420px 1fr;
+  gap: 0;
+  flex: 1;
+  overflow: hidden;
+}
+
+/* ── Painel esquerdo (formulário) ── */
+.panel-form {
+  background: var(--white);
+  border-right: 1px solid var(--gray-200);
+  overflow-y: auto;
+  height: calc(100vh - 60px);
+  position: sticky;
+  top: 60px;
+}
+
+/* ── Painel direito (preview) ── */
+.panel-preview {
+  background: var(--gray-100);
+  overflow-y: auto;
+  height: calc(100vh - 60px);
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.panel-preview-label {
+  font-size: .7rem;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  color: var(--gray-400);
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+/* Imagem da logo - pequena e redonda */
+.logo-images {
+  width: 40px;  /* Ajuste este valor para o tamanho desejado */
+  height: 40px; /* Mesmo valor da width para manter formato redondo */
+  border-radius: 6px; /* Torna a imagem redonda */
+  object-fit: cover; /* Garante que a imagem preencha o círculo sem distorcer */
+  object-position: center; /* Centraliza a imagem dentro do círculo */
+}
+
+.prop-divider {
+  width: 100%;
+  height: 1px;
+  background: #ccc;
+  margin: 12px 0;
+}
+
+/* ── Botões da topbar ── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 18px;
+  border-radius: var(--radius);
+  font-size: .82rem;
+  font-weight: 600;
+  border: none;
+  transition: all .18s ease;
+  letter-spacing: .02em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+  color: var(--navy);
+  box-shadow: 0 2px 8px rgba(184,151,58,.35);
+}
+.btn-gold:hover {
+  background: linear-gradient(135deg, var(--gold-light), var(--gold));
+  box-shadow: 0 4px 14px rgba(184,151,58,.45);
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--gray-400);
+  border: 1px solid rgba(255,255,255,.18);
+}
+.btn-outline:hover {
+  background: rgba(255,255,255,.08);
+  color: var(--white);
+}
+
+
+
+/* ============================================ */
+/* RESPONSIVIDADE COMPLETA E OTIMIZADA */
+/* ============================================ */
+
+/* Tablets grandes e laptops pequenos (1024px - 1200px) */
+@media (max-width: 1200px) {
+  .workspace {
+    grid-template-columns: 380px 1fr;
+  }
+  
+  .panel-preview {
+    padding: 28px 20px;
+  }
+}
+
+/* Tablets (768px - 1024px) */
+@media (max-width: 1024px) {
+  .workspace {
+    grid-template-columns: 340px 1fr;
+  }
+  
+  .panel-form {
+    height: calc(100vh - 60px);
+  }
+  
+  .panel-preview {
+    padding: 24px 16px;
+  }
+  
+  .topbar {
+    padding: 0 24px;
+  }
+  
+  .topbar-title {
+    font-size: 0.95rem;
+  }
+  
+  .topbar-subtitle {
+    font-size: 0.68rem;
+  }
+}
+
+/* Tablets pequenos e celulares grandes (600px - 768px) */
+@media (max-width: 768px) {
+  .topbar {
+    padding: 0 16px;
+    height: 55px;
+  }
+  
+  .topbar-logo-circle {
+    width: 32px;
+    height: 32px;
+    font-size: 0.95rem;
+  }
+  
+  .topbar-title {
+    font-size: 0.85rem;
+  }
+  
+  .topbar-subtitle {
+    font-size: 0.6rem;
+  }
+  
+  .topbar-actions {
+    gap: 6px;
+  }
+  
+  .btn {
+    padding: 6px 12px;
+    font-size: 0.7rem;
+    gap: 4px;
+  }
+  
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+  
+  .panel-form {
+    height: auto;
+    max-height: 50vh;
+    position: static;
+    border-right: none;
+    border-bottom: 1px solid var(--gray-200);
+  }
+  
+  .panel-preview {
+    height: auto;
+    min-height: 50vh;
+    padding: 20px 16px;
+  }
+  
+  .panel-preview-label {
+    font-size: 0.65rem;
+    margin-bottom: 12px;
+  }
+}
+
+/* Celulares (480px - 600px) */
+@media (max-width: 600px) {
+  .topbar {
+    padding: 0 12px;
+    height: 50px;
+  }
+  
+  .topbar-brand {
+    gap: 8px;
+  }
+  
+  .topbar-logo-circle {
+    width: 28px;
+    height: 28px;
+    font-size: 0.85rem;
+  }
+  
+  .topbar-title {
+    font-size: 0.75rem;
+  }
+  
+  .topbar-subtitle {
+    font-size: 0.55rem;
+    display: none; /* Esconde o subtítulo em telas muito pequenas */
+  }
+  
+  .topbar-actions {
+    gap: 5px;
+  }
+  
+  .btn {
+    padding: 5px 10px;
+    font-size: 0.65rem;
+  }
+  
+  .panel-form {
+    max-height: 45vh;
+  }
+  
+  .panel-preview {
+    padding: 16px 12px;
+    min-height: 55vh;
+  }
+}
+
+/* Celulares muito pequenos (até 480px) */
+@media (max-width: 480px) {
+  .topbar {
+    padding: 0 10px;
+    height: 48px;
+  }
+  
+  .topbar-logo-circle {
+    width: 24px;
+    height: 24px;
+    font-size: 0.75rem;
+  }
+  
+  .topbar-title {
+    font-size: 0.7rem;
+  }
+  
+  .btn {
+    padding: 4px 8px;
+    font-size: 0.6rem;
+  }
+  
+  .btn span {
+    display: none; /* Esconde texto dos botões, mostra só ícones */
+  }
+  
+  .btn svg {
+    margin: 0;
+  }
+  
+  .panel-form {
+    max-height: 40vh;
+  }
+  
+  .panel-preview {
+    padding: 12px 8px;
+  }
+  
+  .panel-preview-label {
+    font-size: 0.6rem;
+    margin-bottom: 8px;
+  }
+}
+
+/* Ajustes para orientação landscape em celulares */
+@media (max-width: 900px) and (orientation: landscape) {
+  .panel-form {
+    max-height: 60vh;
+  }
+  
+  .panel-preview {
+    min-height: 40vh;
+  }
+  
+  .topbar {
+    height: 50px;
+  }
+}
+
+/* Ajustes para telas muito grandes (acima de 1600px) */
+@media (min-width: 1600px) {
+  .workspace {
+    grid-template-columns: 480px 1fr;
+  }
+  
+  .panel-preview {
+    padding: 40px 32px;
+  }
+  
+  .panel-form {
+    height: calc(100vh - 60px);
+  }
+}
+
+/* Suporte para telas com altura pequena */
+@media (max-height: 700px) and (min-width: 769px) {
+  .panel-form {
+    height: calc(100vh - 60px);
+  }
+  
+  .panel-preview {
+    height: calc(100vh - 60px);
+  }
+}
+
+/* Ajustes de acessibilidade - reduz movimento */
+@media (prefers-reduced-motion: reduce) {
+  .btn {
+    transition: none;
+  }
+  
+  .btn-gold:hover {
+    transform: none;
+  }
+}

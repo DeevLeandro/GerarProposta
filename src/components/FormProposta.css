@@ -1,0 +1,146 @@
+/* FormProposta.css – estilos do formulário lateral */
+
+.form-container {
+  padding: 0 0 40px;
+}
+
+/* ── Seção ── */
+.form-section {
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--gray-100);
+}
+
+.form-section:last-child {
+  border-bottom: none;
+}
+
+.section-title {
+  font-size: .8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  color: var(--navy);
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.section-icon {
+  font-size: 1rem;
+}
+
+/* ── Campos ── */
+.field-group {
+  margin-bottom: 12px;
+}
+
+.field-group label {
+  display: block;
+  font-size: .72rem;
+  font-weight: 600;
+  color: var(--gray-600);
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  margin-bottom: 5px;
+}
+
+.field-group input,
+.field-group select,
+.field-group textarea {
+  width: 100%;
+  padding: 8px 11px;
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius);
+  font-size: .88rem;
+  color: var(--gray-800);
+  background: var(--white);
+  transition: border-color .15s, box-shadow .15s;
+  appearance: auto;
+}
+
+.field-group input:focus,
+.field-group select:focus,
+.field-group textarea:focus {
+  outline: none;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(184,151,58,.12);
+}
+
+.field-group textarea {
+  resize: vertical;
+  min-height: 80px;
+  line-height: 1.5;
+}
+
+.field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.field-small {
+  max-width: 140px;
+}
+
+/* ── Cartão de voo ── */
+.voo-card {
+  background: var(--gray-50);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-lg);
+  padding: 14px 16px;
+  margin-bottom: 14px;
+}
+
+.voo-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.voo-numero {
+  font-size: .72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .07em;
+  color: var(--navy);
+}
+
+.btn-remover-voo {
+  background: none;
+  border: 1px solid var(--gray-200);
+  color: var(--gray-600);
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  font-size: .7rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all .15s;
+}
+
+.btn-remover-voo:hover {
+  background: var(--danger);
+  border-color: var(--danger);
+  color: var(--white);
+}
+
+.btn-add-voo {
+  width: 100%;
+  padding: 9px;
+  background: transparent;
+  border: 1.5px dashed var(--gold);
+  border-radius: var(--radius);
+  color: var(--gold-dark);
+  font-size: .82rem;
+  font-weight: 600;
+  letter-spacing: .03em;
+  transition: all .18s;
+}
+
+.btn-add-voo:hover {
+  background: rgba(184,151,58,.07);
+  border-style: solid;
+}

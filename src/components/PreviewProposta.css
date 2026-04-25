@@ -1,0 +1,486 @@
+/* PreviewProposta.css – layout fiel ao PDF modelo */
+
+/* ── Folha A4 ── */
+.proposta-a4 {
+  width: 210mm;
+  min-height: 297mm;
+  background: #fff;
+  font-family: Arial, 'Helvetica Neue', sans-serif;
+  font-size: 9pt;
+  color: #111;
+  padding: 14mm 14mm 10mm;
+  box-shadow: 0 4px 32px rgba(0,0,0,.18);
+  position: relative;
+  box-sizing: border-box;
+}
+
+/* ════════ CABEÇALHO ════════ */
+.prop-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8px;
+  gap: 12px;
+}
+
+/* Logo V + empresa */
+.prop-empresa {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.prop-logo-v {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-v-letter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background: linear-gradient(145deg, #B8973A, #8A6E25);
+  color: #fff;
+  font-family: Georgia, serif;
+  font-size: 1.7rem;
+  font-weight: 700;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.logo-v-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+/* Imagem da logo - pequena e redonda */
+.logo-image {
+  width: 80px;  /* Ajuste este valor para o tamanho desejado */
+  height: 80px; /* Mesmo valor da width para manter formato redondo */
+  border-radius: 6px; /* Torna a imagem redonda */
+  object-fit: cover; /* Garante que a imagem preencha o círculo sem distorcer */
+  object-position: center; /* Centraliza a imagem dentro do círculo */
+}
+
+.logo-brand {
+  font-size: 11pt;
+  font-weight: 700;
+  color: #B8973A;
+  letter-spacing: .05em;
+  font-family: Georgia, serif;
+}
+
+.logo-slogan {
+  font-size: 6.5pt;
+  color: #888;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.prop-empresa-info {
+  font-size: 8pt;
+  line-height: 1.55;
+  color: #333;
+  margin-top: 2px;
+}
+
+/* Tabela cliente */
+.prop-cliente-box {
+  flex-shrink: 0;
+  min-width: 240px;
+}
+
+.prop-cliente-table {
+  border-collapse: collapse;
+  width: 100%;
+  border: 1.5px solid #1A2540;
+}
+
+.prop-cliente-table td {
+  padding: 4px 8px;
+  font-size: 8.5pt;
+  border: 1px solid #1A2540;
+}
+
+.prop-label-cell {
+  background: #1A2540;
+  color: #fff;
+  font-weight: 700;
+  white-space: nowrap;
+  padding: 4px 8px;
+}
+
+.prop-value-cell {
+  font-weight: 600;
+  color: #111;
+  min-width: 130px;
+}
+
+.prop-date-cell {
+  background: #1A2540;
+  color: #fff;
+  font-weight: 700;
+  white-space: nowrap;
+  text-align: right;
+  padding: 4px 8px;
+}
+
+/* Slogan */
+.prop-slogan-bar {
+  text-align: center;
+  font-size: 13pt;
+  font-weight: 700;
+  color: #1A2540;
+  margin: 10px 0 10px;
+  font-family: Georgia, serif;
+}
+
+/* ════════ ROTA ════════ */
+.prop-rota-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+}
+
+.prop-rota-table td {
+  padding: 4px 10px;
+  font-size: 8.5pt;
+  border: 1px solid #ccc;
+}
+
+.rota-label {
+  background: #1A2540;
+  color: #fff;
+  font-weight: 700;
+  width: 60px;
+}
+
+.rota-value {
+  font-weight: 600;
+}
+
+/* ════════ TABELA VOOS ════════ */
+.prop-voos-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 12px;
+}
+
+.prop-voos-table th {
+  background: #1A2540;
+  color: #fff;
+  font-size: 8pt;
+  font-weight: 700;
+  padding: 5px 7px;
+  text-align: center;
+  border: 1px solid #fff;
+}
+
+.prop-voos-table td {
+  border: 1px solid #ddd;
+  padding: 5px 7px;
+  font-size: 8pt;
+  vertical-align: middle;
+  text-align: center;
+}
+
+.prop-voos-table td:nth-child(6),
+.prop-voos-table td:nth-child(7) {
+  text-align: left;
+}
+
+.prop-voos-table tbody tr:nth-child(odd) {
+  background: #f7f8fa;
+}
+
+.prop-voos-table tbody tr:nth-child(even) {
+  background: #fff;
+}
+
+.tr-blank td {
+  height: 26px;
+  background: #fff !important;
+}
+
+/* Logo da companhia */
+.td-companhia {
+  width: 80px;
+}
+
+.logo-companhia {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 36px;
+  border-radius: 4px;
+  font-size: 8pt;
+  font-weight: 700;
+  letter-spacing: .04em;
+  margin: 0 auto;
+  line-height: 1;
+  gap: 2px;
+}
+
+.logo-nome {
+  font-size: 5pt;
+  font-weight: 400;
+  opacity: .85;
+  text-align: center;
+  line-height: 1;
+}
+
+.td-data {
+  font-size: 7.5pt;
+  color: #555;
+}
+
+.td-cabine {
+  font-weight: 700;
+  font-size: 7.5pt;
+  letter-spacing: .03em;
+}
+
+/* ════════ TABELA HOSPEDAGEM ════════ */
+.prop-hotel-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 12px;
+}
+
+.th-hotel-title {
+  background: #1A2540;
+  color: #fff;
+  font-size: 9pt;
+  font-weight: 700;
+  padding: 5px 8px;
+  text-align: left;
+}
+
+.prop-hotel-table th {
+  background: #243154;
+  color: #fff;
+  font-size: 8pt;
+  font-weight: 700;
+  padding: 4px 8px;
+  text-align: left;
+  border: 1px solid #1A2540;
+}
+
+.prop-hotel-table td {
+  border: 1px solid #ddd;
+  padding: 5px 8px;
+  font-size: 8pt;
+}
+
+/* ════════ VALOR DESTAQUE ════════ */
+.prop-valor-box {
+  background: linear-gradient(90deg, #B8973A 0%, #8A6E25 100%);
+  color: #fff;
+  text-align: center;
+  font-size: 13pt;
+  font-weight: 700;
+  padding: 9px 16px;
+  margin: 10px 0;
+  border-radius: 2px;
+  letter-spacing: .01em;
+}
+
+.prop-valor-total {
+  font-size: 10pt;
+  opacity: .88;
+}
+
+/* ════════ PAGAMENTO / BAGAGEM ════════ */
+.prop-pagamento {
+  margin: 8px 0;
+  line-height: 1.7;
+  font-size: 8.5pt;
+}
+
+.prop-pagamento p {
+  margin-bottom: 2px;
+}
+
+/* ════════ BENEFÍCIOS ════════ */
+.prop-beneficios {
+  margin: 8px 0;
+  font-size: 8.5pt;
+  line-height: 1.7;
+}
+
+.beneficios-title {
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+/* ════════ OBSERVAÇÕES ════════ */
+.prop-obs {
+  margin: 8px 0;
+  font-size: 8.5pt;
+  line-height: 1.6;
+  padding: 8px 10px;
+  border-left: 3px solid #B8973A;
+  background: #fdfbf5;
+}
+
+.obs-title {
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: #8A6E25;
+}
+
+/* ════════ RODAPÉ ════════ */
+.prop-footer {
+  margin-top: 16px;
+}
+
+.footer-cadastur {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.footer-qr {
+  width: 48px;
+  height: 48px;
+  border: 2px solid #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  color: #ccc;
+  flex-shrink: 0;
+  border-radius: 2px;
+}
+
+.footer-cadastur-badge {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.cadastur-check {
+  font-size: 12pt;
+  color: #1A7A3B;
+  font-weight: 700;
+}
+
+.cadastur-text {
+  font-size: 10pt;
+  font-weight: 700;
+  color: #1A7A3B;
+  letter-spacing: .04em;
+}
+
+.cadastur-sub {
+  font-size: 7pt;
+  color: #666;
+}
+
+.footer-hr {
+  border: none;
+  border-top: 1.5px solid #ccc;
+  margin: 8px 0 6px;
+}
+
+.CadastroTur-image {
+  width: 200px;  /* Ajuste conforme necessário */
+  height: auto;  /* Mantém a proporção */
+  border-radius: 0;
+}
+
+.footer-aviso {
+  font-size: 7pt;
+  color: #444;
+  line-height: 1.5;
+  padding: 6px 8px;
+  background: #1A2540;
+  color: #ccc;
+  border-radius: 2px;
+}
+
+.footer-aviso strong {
+  color: #fff;
+}
+
+/* 📱 RESPONSIVIDADE */
+@media (max-width: 768px) {
+
+  .proposta-a4 {
+    width: 100%;
+    min-height: auto;
+    padding: 16px;
+    box-shadow: none;
+  }
+
+  /* Cabeçalho empilhado */
+  .prop-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .prop-cliente-box {
+    width: 100%;
+    min-width: unset;
+    margin-top: 10px;
+  }
+
+  /* Logo menor */
+  .logo-image {
+    width: 60px;
+    height: 60px;
+  }
+
+  .logo-v-letter {
+    width: 36px;
+    height: 36px;
+    font-size: 1.2rem;
+  }
+
+  /* Texto central */
+  .prop-slogan-bar {
+    font-size: 11pt;
+    text-align: center;
+  }
+
+  /* TABELAS VIRAM SCROLL */
+  .prop-voos-table,
+  .prop-hotel-table,
+  .prop-rota-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  /* Fonte menor geral */
+  .prop-voos-table th,
+  .prop-voos-table td,
+  .prop-hotel-table td,
+  .prop-hotel-table th {
+    font-size: 7pt;
+  }
+
+  /* Valor destaque */
+  .prop-valor-box {
+    font-size: 11pt;
+    padding: 10px;
+  }
+
+  /* Rodapé */
+  .footer-cadastur {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .CadastroTur-image {
+    width: 140px;
+  }
+}
