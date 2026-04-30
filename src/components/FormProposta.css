@@ -144,3 +144,67 @@
   background: rgba(184,151,58,.07);
   border-style: solid;
 }
+
+/* ── Cartão de hotel ── */
+.hotel-card {
+  background: var(--gray-50);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-lg);
+  padding: 14px 16px;
+  margin-bottom: 14px;
+}
+
+.hotel-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.hotel-numero {
+  font-size: .72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .07em;
+  color: var(--navy);
+}
+
+.btn-remover-hotel {
+  background: none;
+  border: 1px solid var(--gray-200);
+  color: var(--gray-600);
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  font-size: .7rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all .15s;
+}
+
+.btn-remover-hotel:hover {
+  background: var(--danger);
+  border-color: var(--danger);
+  color: var(--white);
+}
+
+.btn-add-hotel {
+  width: 100%;
+  padding: 9px;
+  background: transparent;
+  border: 1.5px dashed var(--gold);
+  border-radius: var(--radius);
+  color: var(--gold-dark);
+  font-size: .82rem;
+  font-weight: 600;
+  letter-spacing: .03em;
+  transition: all .18s;
+  margin-top: 4px;
+}
+
+.btn-add-hotel:hover {
+  background: rgba(184,151,58,.07);
+  border-style: solid;
+}
+

@@ -484,3 +484,102 @@
     width: 140px;
   }
 }
+
+/* Estilos para logos com imagem */
+.logo-companhia-img {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-width: 60px;
+}
+
+.logo-image-companhia {
+  max-width: 56px;
+  max-height: 32px;
+  object-fit: contain;
+}
+
+.logo-loading {
+  width: 56px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  color: #999;
+}
+
+.logo-companhia {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  min-width: 56px;
+  height: 36px;
+  border-radius: 4px;
+  font-size: 10pt;
+  font-weight: 700;
+  letter-spacing: .04em;
+  margin: 0 auto;
+  line-height: 1;
+  gap: 2px;
+  padding: 4px;
+}
+
+.logo-nome {
+  font-size: 6pt;
+  font-weight: 400;
+  opacity: .85;
+  text-align: center;
+  line-height: 1.2;
+  max-width: 70px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Ajuste para telas menores */
+@media (max-width: 768px) {
+  .logo-image-companhia {
+    max-width: 40px;
+    max-height: 24px;
+  }
+  
+  .logo-companhia {
+    width: 45px;
+    min-width: 45px;
+    height: 30px;
+    font-size: 8pt;
+  }
+  
+  .logo-nome {
+    font-size: 5pt;
+    max-width: 55px;
+  }
+}
+
+/* Estilo para o valor da hospedagem */
+.prop-hotel-valor {
+  margin: 8px 0 12px 0;
+  padding: 6px 12px;
+  background: #f0f4f8;
+  border-left: 3px solid #B8973A;
+  font-size: 9pt;
+  color: #1A2540;
+}
+
+.prop-hotel-valor strong {
+  color: #8A6E25;
+}
+
+/* Responsividade para o valor do hotel */
+@media (max-width: 768px) {
+  .prop-hotel-valor {
+    font-size: 8pt;
+    padding: 5px 10px;
+  }
+}
+
