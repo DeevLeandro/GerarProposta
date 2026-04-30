@@ -18,7 +18,7 @@ function Header({ nomeCliente, onLimpar }) {
       {/* Marca */}
       <div className="topbar-brand">
          <img 
-                src='/images/Logo.png' 
+                src='/images/logo moderna.png' 
                 alt='Logo Vieira'
                 className="logo-images"
               />

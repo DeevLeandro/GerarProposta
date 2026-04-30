@@ -208,3 +208,77 @@
   border-style: solid;
 }
 
+/* FormProposta.css - Adicione no final do arquivo */
+
+/* ── Toggle switches para tipo de cotação ── */
+.toggle-group {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 8px;
+}
+
+.toggle-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  padding: 8px 16px;
+  background: var(--gray-50);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius);
+  transition: all 0.2s;
+}
+
+.toggle-item:hover {
+  background: var(--gray-100);
+  border-color: var(--gold);
+}
+
+.toggle-item input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: var(--gold);
+  margin: 0;
+}
+
+.toggle-label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--gray-700);
+  cursor: pointer;
+}
+
+.toggle-item:has(input:checked) {
+  background: rgba(184, 151, 58, 0.1);
+  border-color: var(--gold);
+}
+
+.toggle-item:has(input:checked) .toggle-label {
+  color: var(--gold-dark);
+  font-weight: 600;
+}
+
+.toggle-hint {
+  margin-top: 8px;
+}
+
+.hint-warning {
+  font-size: 0.75rem;
+  color: var(--danger);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+  .toggle-group {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .toggle-item {
+    padding: 6px 12px;
+  }
+}
